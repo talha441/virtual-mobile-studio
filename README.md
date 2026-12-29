@@ -7,6 +7,24 @@ Run and manage a virtual Android phone on your PC using the official Android Emu
 ## ⚠️ Honest limits
 This is a professional launcher/manager and configuration tool. It does not contain Android, iOS, Windows or macOS. You must install the official emulator/hypervisor and use operating-system images you are licensed to use. iOS cannot legally/practically be virtualized on a Windows PC; iPhone cannot run a virtual Android phone; macOS may only be virtualized on Apple hardware under Apple's licence.
 
+## ⚡ Terminal Mode — computer terminal-এর ভিতরে Android, third-party viewer ছাড়া
+
+Latest Android (API বেছে নেওয়া যায়), RAM 1–16 GB:
+
+```bash
+git clone https://github.com/talha441/virtual-mobile-studio.git
+```
+
+```bash
+cd virtual-mobile-studio
+```
+
+```bash
+python virtualmobile.py --terminal --ram 8 --api 35
+```
+
+Android headless চলবে আর `adb shell` দিয়ে Android-এর terminal সরাসরি এই terminal-এর ভিতরেই open হবে। Android-এর graphical screen terminal-এর ভিতরে আসা সম্ভব না — screen চাইলে `--launch` দিয়ে emulator window। আগে Android Studio/SDK install লাগবে।
+
 ## 🚀 Usage
 ```bash
 python virtualmobile.py --check --name CyberPhone --ram 8
